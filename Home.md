@@ -1,0 +1,1 @@
+Wellcome to the Snaketris wiki. There's nothing to find for players because this wiki is meant to be a home of _documentation_, so there are a lot of information about functions, variables and other stuff. The most of it is written in Russian and JavaScript.
